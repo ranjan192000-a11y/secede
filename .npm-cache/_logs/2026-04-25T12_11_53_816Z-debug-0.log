@@ -1,0 +1,18 @@
+0 verbose cli /Users/akash/.nvm/versions/node/v24.11.1/bin/node /Users/akash/.nvm/versions/node/v24.11.1/bin/npm
+1 info using npm@11.12.1
+2 info using node@v24.11.1
+3 silly config load:file:/Users/akash/.nvm/versions/node/v24.11.1/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/akash/Downloads/landing page/.npmrc
+5 silly config load:file:/Users/akash/.npmrc
+6 silly config load:file:/Users/akash/.nvm/versions/node/v24.11.1/etc/npmrc
+7 verbose title npm config get cache
+8 verbose argv "config" "get" "cache"
+9 verbose logfile logs-max:10 dir:/Users/akash/Downloads/landing page/.npm-cache/_logs/2026-04-25T12_11_53_816Z-
+10 verbose logfile /Users/akash/Downloads/landing page/.npm-cache/_logs/2026-04-25T12_11_53_816Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd /Users/akash/Downloads/landing page
+13 verbose os Darwin 25.4.0
+14 verbose node v24.11.1
+15 verbose npm  v11.12.1
+16 verbose exit 0
+17 info ok
